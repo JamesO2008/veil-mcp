@@ -1,0 +1,16 @@
+[package]
+name = "veil-parser"
+version = "1.0.0"
+edition = "2021"
+description = "Zero-dependency native Rust HTML-to-structured-content extractor for Veil MCP (bun:ffi)"
+
+[lib]
+name = "veil_parser"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true

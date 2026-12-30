@@ -1,0 +1,11 @@
+node_modules/
+dist/
+downloads/
+exports/
+native/veil-parser/target/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+cookies.json
+session-state.json
+.env
